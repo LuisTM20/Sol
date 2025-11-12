@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solchesitos</title>
+    
+    <style>
+        body {
+            /* Usamos una fuente más moderna y limpia */
+            font-family: Arial, sans-serif;
+            
+            /* Fondo azul muy claro para toda la página */
+            background-color: #f0f8ff; 
+            
+            /* Esto ayuda a centrar la tarjeta vertical y horizontalmente */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; /* Ocupa al menos toda la altura de la pantalla */
+            margin: 0;
+        }
+
+        /* Creamos una "tarjeta" para el producto */
+        .tarjeta-producto {
+            background-color: #ffffff; /* Fondo blanco para la tarjeta */
+            border-radius: 10px; /* Esquinas redondeadas */
+            
+            /* Sombra suave para que parezca "flotar" */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+            
+            padding: 25px; /* Espacio interno */
+            width: 300px; /* Ancho fijo de la tarjeta */
+            text-align: center; /* Centra todo el contenido */
+            
+            /* Un borde sutil de color azul */
+            border: 1px solid #b3d9ff; 
+        }
+
+        h1 {
+            /* Título en azul oscuro */
+            color: #0056b3; 
+            margin-top: 0; /* Quita el espacio extra de arriba */
+        }
+
+        p {
+            color: #555; /* Color de texto gris oscuro, fácil de leer */
+            font-size: 1.1em; /* Tamaño de letra un poco más grande */
+        }
+
+        /* Le damos un estilo especial al precio */
+        .precio {
+            font-size: 1.6em; /* Mucho más grande */
+            font-weight: bold; /* En negritas */
+            color: #007bff; /* Un azul más brillante */
+            margin: 15px 0; /* Espacio arriba y abajo */
+        }
+
+        img {
+            /* La imagen ocupa todo el ancho de la tarjeta */
+            max-width: 100%; 
+            height: auto; /* Mantiene la proporción */
+            border-radius: 5px; /* Esquinas redondeadas para la imagen */
+        }
+    </style>
+    </head>
+<body>
+
+    <div class="tarjeta-producto">
+    
+        <h1>Solchesitos</h1>
+        
+        <p>Chetos sabor queso.</p>
+        
+        <p class="precio">Precio $11</p>
+        
+        <img src="https://static.wixstatic.com/media/7f1fe6_fbe6f836a31d4c4d80f4fb0a0ce9de58~mv2.jpeg/v1/fill/w_480,h_480,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/7f1fe6_fbe6f836a31d4c4d80f4fb0a0ce9de58~mv2.jpeg">
+
+    </div>
+
+</body>
+</html>
